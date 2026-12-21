@@ -3,6 +3,8 @@
 </p>
 
 <h1 align="center">LLMxRay</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lognebudo-llmxray-eb15540c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lognebudo-llmxray-eb15540c)
+
 <p align="center"><strong>Voyez ce que votre IA locale fait réellement.</strong></p>
 <p align="center">
   Pointez VS Code Copilot, Open WebUI, Continue, n8n ou votre propre agent vers LLMxRay plutôt que vers Ollama, et voyez chaque tour :<br/>

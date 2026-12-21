@@ -3,6 +3,8 @@
 </p>
 
 <h1 align="center">LLMxRay</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lognebudo-llmxray-eb15540c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lognebudo-llmxray-eb15540c)
+
 <p align="center"><strong>看清你的本地 AI 到底在做什么。</strong></p>
 <p align="center">
   把 VS Code Copilot、Open WebUI、Continue、n8n 或你自己的智能体指向 LLMxRay 而不是 Ollama，就能看到每一轮：<br/>
