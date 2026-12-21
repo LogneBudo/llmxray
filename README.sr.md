@@ -3,6 +3,8 @@
 </p>
 
 <h1 align="center">LLMxRay</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lognebudo-llmxray-eb15540c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lognebudo-llmxray-eb15540c)
+
 <p align="center"><strong>Vidite šta vaša lokalna AI zaista radi.</strong></p>
 <p align="center">
   Usmerite VS Code Copilot, Open WebUI, Continue, n8n ili svog agenta na LLMxRay umesto na Ollama, i vidite svaki korak:<br/>

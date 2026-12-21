@@ -5,6 +5,8 @@
 </p>
 
 <h1 align="center">LLMxRay</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lognebudo-llmxray-eb15540c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lognebudo-llmxray-eb15540c)
+
 <p align="center"><strong>انظر ما الذي يفعله ذكاؤك الاصطناعي المحلّي فعلاً.</strong></p>
 <p align="center">
   وجّه VS Code Copilot أو Open WebUI أو Continue أو n8n أو وكيلك الخاص إلى LLMxRay بدلاً من Ollama، وشاهد كل دور:<br/>
